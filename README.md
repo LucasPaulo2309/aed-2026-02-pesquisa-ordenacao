@@ -1,0 +1,1 @@
+# aed-2026-02-pesquisa-ordenacao
